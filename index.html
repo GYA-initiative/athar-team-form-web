@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>استمارة الانضمام إلى فريق ATHAR | أثَر</title>
+<meta name="description" content="استمارة الانضمام إلى فريق أثر — منصة تعليمية تصنع الفرص وتُلهم الأثر. املأ بياناتك واختر مجالك وابدأ رحلتك مع فريق ATHAR.">
+<meta name="theme-color" content="#3f2a47">
+<meta property="og:title" content="استمارة الانضمام إلى فريق ATHAR">
+<meta property="og:description" content="ATHAR | أثَر — منصة تعليمية تصنع الفرص وتُلهم الأثر">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="bar">
+  <a class="brand" href="https://learn-with-athar.vercel.app" aria-label="أثر — الموقع الرئيسي">
+    <img src="logo-base.png" alt="شعار أثر" width="34" height="36">
+    <span>أثر</span>
+  </a>
+  <a class="bar-link" href="https://learn-with-athar.vercel.app">الموقع الرئيسي</a>
+</div>
+
+<header class="hero">
+  <div class="hero-logo" aria-hidden="true">
+    <img class="lg-base" src="logo-base.png" alt="" width="300" height="317">
+    <img class="lg-cap" src="logo-cap.png" alt="" width="154" height="116">
+  </div>
+  <h1>استمارة الانضمام إلى فريق ATHAR</h1>
+  <p class="tag">ATHAR | أثَر — منصة تعليمية تصنع الفرص وتُلهم الأثر</p>
+  <p class="intro">نرحب بانضمامك إلى فريق ATHAR! نبحث عن أشخاص لديهم الرغبة في التعلم والتطوير والعمل الجماعي، والمساهمة في تقديم محتوى وفرص مفيدة للشباب العربي.</p>
+</header>
+
+<main class="wrap">
+  <section class="card" id="formCard">
+
+    <ol class="steps" id="steps" aria-label="خطوات الاستمارة">
+      <li class="step is-on" data-step="1"><span class="dot">1</span><span class="lbl">المعلومات الشخصية</span></li>
+      <li class="step" data-step="2"><span class="dot">2</span><span class="lbl">معلومات عنك</span></li>
+      <li class="step" data-step="3"><span class="dot">3</span><span class="lbl">معلومات عن المجال</span></li>
+      <li class="step" data-step="4"><span class="dot">4</span><span class="lbl">مراجعة وإرسال</span></li>
+      <li class="bar-track" aria-hidden="true"><span class="bar-fill" id="barFill"></span></li>
+    </ol>
+
+    <div class="restore" id="restore" hidden>
+      <span>استعدنا إجاباتك المحفوظة من قبل.</span>
+      <button type="button" class="link-btn" id="resetBtn">ابدأ استمارة جديدة</button>
+    </div>
+
+    <form id="f" novalidate autocomplete="on">
+
+      <!-- STEP 1 -->
+      <section class="pane is-on" data-pane="1" aria-labelledby="p1h">
+        <h2 id="p1h">المعلومات الشخصية</h2>
+        <p class="ph">البيانات الأساسية عشان نقدر نتواصل معاك ونراجع طلبك.</p>
+
+        <div class="grid">
+          <div class="field">
+            <label for="name">الاسم بالكامل <b>*</b></label>
+            <input id="name" name="name" type="text" inputmode="text" autocomplete="name" placeholder="اكتب اسمك الثلاثي" maxlength="80" required>
+            <small class="err" data-err="name"></small>
+          </div>
+
+          <div class="field">
+            <label for="phone">رقم الهاتف <b>*</b></label>
+            <input id="phone" name="phone" type="tel" inputmode="tel" dir="ltr" autocomplete="tel" placeholder="01xxxxxxxxx أو +201xxxxxxxxx" maxlength="20" required>
+            <small class="err" data-err="phone"></small>
+          </div>
+
+          <div class="field">
+            <label for="email">البريد الإلكتروني <span class="opt">(اختياري)</span></label>
+            <input id="email" name="email" type="email" inputmode="email" dir="ltr" autocomplete="email" placeholder="name@example.com" maxlength="120">
+            <small class="err" data-err="email"></small>
+          </div>
+
+          <div class="field">
+            <label for="age">السن <b>*</b></label>
+            <input id="age" name="age" type="number" inputmode="numeric" min="10" max="100" step="1" placeholder="مثال: 19" required>
+            <small class="err" data-err="age"></small>
+          </div>
+
+          <div class="field wide">
+            <label for="location">الدولة والمدينة <b>*</b></label>
+            <input id="location" name="location" type="text" autocomplete="address-level2" placeholder="مثال: مصر — المنصورة" maxlength="120" required>
+            <small class="err" data-err="location"></small>
+          </div>
+        </div>
+
+        <fieldset class="field dept-field">
+          <legend>ما المجال الذي ترغب في الانضمام إليه؟ <b>*</b></legend>
+          <div class="depts" id="depts" role="radiogroup" aria-label="المجال"></div>
+          <small class="err" data-err="department"></small>
+        </fieldset>
+
+        <div class="nav">
+          <span></span>
+          <button type="button" class="btn primary" data-next="2">التالي</button>
+        </div>
+      </section>
+
+      <!-- STEP 2 -->
+      <section class="pane" data-pane="2" aria-labelledby="p2h">
+        <h2 id="p2h">معلومات عنك</h2>
+        <p class="ph">جاوب بصراحة وبتفصيل، الإجابات دي بتساعدنا نتعرف عليك أكتر.</p>
+        <div id="aboutQs" class="qs"></div>
+        <div class="nav">
+          <button type="button" class="btn ghost" data-prev="1">السابق</button>
+          <button type="button" class="btn primary" data-next="3">التالي</button>
+        </div>
+      </section>
+
+      <!-- STEP 3 -->
+      <section class="pane" data-pane="3" aria-labelledby="p3h">
+        <h2 id="p3h">معلومات عن المجال</h2>
+        <p class="ph" id="deptHint">الأسئلة دي خاصة بالمجال اللي اخترته.</p>
+        <div id="fieldQs" class="qs"></div>
+        <div class="nav">
+          <button type="button" class="btn ghost" data-prev="2">السابق</button>
+          <button type="button" class="btn primary" data-next="4">مراجعة الطلب</button>
+        </div>
+      </section>
+
+      <!-- STEP 4 -->
+      <section class="pane" data-pane="4" aria-labelledby="p4h">
+        <h2 id="p4h">مراجعة وإرسال</h2>
+        <p class="ph">راجع بياناتك قبل الإرسال، وتقدر تعدل أي خطوة.</p>
+        <div id="review" class="review"></div>
+
+        <div class="ts-box" id="tsBox">
+          <div class="ts-title">تحقق أمني سريع <b>*</b></div>
+          <div id="tsWidget"></div>
+          <small class="err" data-err="ts"></small>
+        </div>
+
+        <label class="consent">
+          <input type="checkbox" id="agree">
+          <span>أقر إن البيانات اللي كتبتها صحيحة، وأوافق على استخدامها لمراجعة طلب الانضمام لفريق أثر.</span>
+        </label>
+        <small class="err" data-err="agree"></small>
+
+        <div class="nav">
+          <button type="button" class="btn ghost" data-prev="3">السابق</button>
+          <button type="submit" class="btn primary" id="sendBtn">إرسال الطلب</button>
+        </div>
+        <p class="send-note" id="sendNote" role="status"></p>
+      </section>
+
+      <input type="text" id="hp" name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    </form>
+  </section>
+
+  <section class="card done" id="doneCard" hidden>
+    <div class="tick" aria-hidden="true">
+      <svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="24"/><path d="M15 27.5l7.5 7.5L37 19"/></svg>
+    </div>
+    <h2>تم إرسال طلبك بنجاح</h2>
+    <p>شكرًا لاهتمامك بالانضمام إلى فريق أثر. طلبك وصلنا وهيراجعه فريق الإدارة، ولو تم قبولك هنتواصل معاك على رقم الهاتف اللي كتبته.</p>
+    <p class="done-sub" id="doneSub"></p>
+    <a class="btn ghost" href="https://learn-with-athar.vercel.app">الرجوع إلى منصة أثر</a>
+  </section>
+</main>
+
+<footer class="foot">
+  <p>أثر — منصة تعليمية تصنع الفرص وتُلهم الأثر</p>
+  <p class="small">Mohamed Ahmed Ali · المؤسس والرئيس التنفيذي</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
